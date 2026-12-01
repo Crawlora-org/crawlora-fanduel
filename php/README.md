@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted FanDuel API at `https://api.crawlora.net/api/v1`. It exposes 72 endpoints covering public racing, casino catalogue, and research data. It does not call or scrape FanDuel directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fanduel-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fanduel-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fanduel-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fanduel-php-pricing)
+
 ## Install
 
 ```sh

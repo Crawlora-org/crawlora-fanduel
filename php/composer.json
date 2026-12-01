@@ -1,6 +1,6 @@
 {
   "name": "crawlora/fanduel",
-  "description": "Crawlora FanDuel API client with 72 endpoints for public racing, casino catalogue, and research data",
+  "description": "PHP client for Crawlora's hosted FanDuel API. Access public racing, casino catalogue, and research data.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -38,6 +38,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fanduel-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-fanduel",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fanduel-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-fanduel/blob/main/php/README.md"
   }
 }
