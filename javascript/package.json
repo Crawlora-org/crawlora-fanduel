@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/fanduel",
   "version": "0.1.0",
-  "description": "Crawlora FanDuel API client with 72 endpoints for public racing, casino catalogue, and research data",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted FanDuel API. Access public racing, casino catalogue, and research data.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=fanduel-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-fanduel/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "fanduel", "fanduel-api", "fanduel-scraper", "fanduel-data", "fanduel-public-racing", "fanduel-casino-catalogue", "fanduel-research-data"],

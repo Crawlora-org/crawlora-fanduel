@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-fanduel"
   spec.version = Crawlora::Fanduel::VERSION
   spec.summary = "FanDuel API client for Crawlora (72 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted FanDuel API. Covers public racing, casino catalogue, and research data across 72 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted FanDuel API. Access public racing, casino catalogue, and research data. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

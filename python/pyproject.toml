@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-fanduel"
 version = "0.1.0"
-description = "Crawlora FanDuel API client with 72 endpoints for public racing, casino catalogue, and research data"
+description = "Python client for Crawlora's hosted FanDuel API. Access public racing, casino catalogue, and research data."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "fanduel", "fanduel-api", "fanduel-scraper", "fanduel-data", "fanduel-public-racing", "fanduel-casino-catalogue", "fanduel-research-data"]
 requires-python = ">=3.10"
